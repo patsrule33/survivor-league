@@ -1,21 +1,10 @@
 {
  "season": 51,
  "title": "Survivor 51",
- "boots_so_far": 14,
- "episodes_aired": 10,
- "updated": "2026-11-26T15:14",
+ "boots_so_far": 16,
+ "episodes_aired": 12,
+ "updated": "2026-12-14T05:31",
  "cast": [
-  {
-   "name": "Cristian",
-   "full_name": "Cristian Chavez",
-   "id": "US0759",
-   "in_game": true,
-   "boot": null,
-   "result": null,
-   "tribe": "Tovuto",
-   "tribe_colour": "#0c41a6",
-   "game_status": "In the game"
-  },
   {
    "name": "Devin",
    "full_name": "Devin Way",
@@ -64,17 +53,6 @@
    "name": "Sharonda",
    "full_name": "Sharonda Cox",
    "id": "US0772",
-   "in_game": true,
-   "boot": null,
-   "result": null,
-   "tribe": "Tovuto",
-   "tribe_colour": "#0c41a6",
-   "game_status": "In the game"
-  },
-  {
-   "name": "Thien An",
-   "full_name": "Thien An Nguyen",
-   "id": "US0754",
    "in_game": true,
    "boot": null,
    "result": null,
@@ -133,6 +111,17 @@
    "in_game": false,
    "boot": 14,
    "result": "12th voted out",
+   "tribe": null,
+   "tribe_colour": null,
+   "game_status": null
+  },
+  {
+   "name": "Cristian",
+   "full_name": "Cristian Chavez",
+   "id": "US0759",
+   "in_game": false,
+   "boot": 15,
+   "result": "13th voted out",
    "tribe": null,
    "tribe_colour": null,
    "game_status": null
@@ -232,6 +221,17 @@
    "in_game": false,
    "boot": 3,
    "result": "Quit",
+   "tribe": null,
+   "tribe_colour": null,
+   "game_status": null
+  },
+  {
+   "name": "Thien An",
+   "full_name": "Thien An Nguyen",
+   "id": "US0754",
+   "in_game": false,
+   "boot": 16,
+   "result": "14th voted out",
    "tribe": null,
    "tribe_colour": null,
    "game_status": null

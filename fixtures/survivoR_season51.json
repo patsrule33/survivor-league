@@ -6,12 +6,6 @@
  "survival_offset": 0,
  "contestants": [
   {
-   "name": "Cristian Chavez",
-   "short": "Cristian",
-   "id": "US0759",
-   "place": null
-  },
-  {
    "name": "Devin Way",
    "short": "Devin",
    "id": "US0761",
@@ -39,12 +33,6 @@
    "name": "Sharonda Cox",
    "short": "Sharonda",
    "id": "US0772",
-   "place": null
-  },
-  {
-   "name": "Thien An Nguyen",
-   "short": "Thien An",
-   "id": "US0754",
    "place": null
   },
   {
@@ -94,6 +82,18 @@
    "short": "Carter",
    "id": "US0758",
    "place": 8
+  },
+  {
+   "name": "Cristian Chavez",
+   "short": "Cristian",
+   "id": "US0759",
+   "place": 7
+  },
+  {
+   "name": "Thien An Nguyen",
+   "short": "Thien An",
+   "id": "US0754",
+   "place": 6
   }
  ],
  "final_placement": [],
@@ -556,13 +556,7 @@
      ]
     }
    ],
-   "specials": [
-    {
-     "type": "idol_in_pocket",
-     "player": "Carter Krull",
-     "source": "survivoR"
-    }
-   ],
+   "specials": [],
    "council": {
     "rounds": [
      [
@@ -601,9 +595,124 @@
      ]
     ]
    }
+  },
+  {
+   "week": 9,
+   "episode": 11,
+   "eliminated": "Cristian Chavez",
+   "challenges": [
+    {
+     "type": "indiv_immunity",
+     "players": [
+      "Sharonda Cox"
+     ]
+    }
+   ],
+   "specials": [
+    {
+     "type": "idol_in_pocket",
+     "player": "Cristian Chavez",
+     "source": "survivoR"
+    }
+   ],
+   "council": {
+    "rounds": [
+     [
+      {
+       "voter": "Cristian Chavez",
+       "target": "Thien An Nguyen"
+      },
+      {
+       "voter": "Sharonda Cox",
+       "target": "Cristian Chavez"
+      },
+      {
+       "voter": "Angelica Loblack",
+       "target": "Cristian Chavez"
+      },
+      {
+       "voter": "Angelica Loblack",
+       "target": "Thien An Nguyen"
+      },
+      {
+       "voter": "Mike Pinsky",
+       "target": "Cristian Chavez"
+      },
+      {
+       "voter": "Thien An Nguyen",
+       "target": "Cristian Chavez"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "week": 10,
+   "episode": 12,
+   "eliminated": "Thien An Nguyen",
+   "challenges": [
+    {
+     "type": "indiv_immunity",
+     "players": [
+      "Mike Pinsky"
+     ]
+    },
+    {
+     "type": "indiv_reward",
+     "players": [
+      "Angelica Loblack"
+     ]
+    }
+   ],
+   "specials": [],
+   "council": {
+    "rounds": [
+     [
+      {
+       "voter": "Eric Macksoud",
+       "target": "Thien An Nguyen"
+      },
+      {
+       "voter": "Sharonda Cox",
+       "target": "Thien An Nguyen"
+      },
+      {
+       "voter": "Devin Way",
+       "target": "Eric Macksoud"
+      },
+      {
+       "voter": "Angelica Loblack",
+       "target": "Thien An Nguyen"
+      },
+      {
+       "voter": "Mike Pinsky",
+       "target": "Thien An Nguyen"
+      },
+      {
+       "voter": "Thien An Nguyen",
+       "target": "Eric Macksoud"
+      }
+     ]
+    ]
+   }
   }
  ],
  "review": [
+  {
+   "id": "3:Played",
+   "week": 9,
+   "advantage": "Extra Vote",
+   "event": "Played",
+   "castaway": "Jelly",
+   "players": [
+    "Jelly"
+   ],
+   "played_for": "Thien An",
+   "success": "Not needed",
+   "votes_nullified": null,
+   "location": "Found around camp",
+   "kind": "advantage_played"
+  },
   {
    "id": "4:Played",
    "week": 1,
@@ -650,6 +759,36 @@
    "votes_nullified": null,
    "location": "Found around camp",
    "kind": "info"
+  },
+  {
+   "id": "8:Found",
+   "week": 9,
+   "advantage": "Safety without Choice",
+   "event": "Found",
+   "castaway": "Sharonda",
+   "players": [
+    "Sharonda"
+   ],
+   "played_for": null,
+   "success": null,
+   "votes_nullified": null,
+   "location": "Journey",
+   "kind": "info"
+  },
+  {
+   "id": "8:Played",
+   "week": 9,
+   "advantage": "Safety without Choice",
+   "event": "Played",
+   "castaway": "Sharonda",
+   "players": [
+    "Sharonda"
+   ],
+   "played_for": "Devin",
+   "success": "Yes",
+   "votes_nullified": null,
+   "location": "Journey",
+   "kind": "advantage_played"
   }
  ]
 }
