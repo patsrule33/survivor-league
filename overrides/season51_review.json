@@ -1,7 +1,9 @@
 {
  "decisions": {
   "4:Played": "award",
-  "5:Played": "award"
+  "5:Played": "award",
+  "3:Played": "none",
+  "8:Played": "award"
  },
  "adjust": []
 }

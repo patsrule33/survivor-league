@@ -613,6 +613,11 @@
      "type": "idol_in_pocket",
      "player": "Cristian Chavez",
      "source": "survivoR"
+    },
+    {
+     "type": "advantage_used",
+     "player": "Sharonda Cox",
+     "source": "review"
     }
    ],
    "council": {
@@ -711,7 +716,8 @@
    "success": "Not needed",
    "votes_nullified": null,
    "location": "Found around camp",
-   "kind": "advantage_played"
+   "kind": "advantage_played",
+   "decision": "none"
   },
   {
    "id": "4:Played",
@@ -788,7 +794,8 @@
    "success": "Yes",
    "votes_nullified": null,
    "location": "Journey",
-   "kind": "advantage_played"
+   "kind": "advantage_played",
+   "decision": "award"
   }
  ]
 }
