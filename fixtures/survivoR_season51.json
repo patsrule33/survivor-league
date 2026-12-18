@@ -6,36 +6,6 @@
  "survival_offset": 0,
  "contestants": [
   {
-   "name": "Devin Way",
-   "short": "Devin",
-   "id": "US0761",
-   "place": null
-  },
-  {
-   "name": "Eric Macksoud",
-   "short": "Eric",
-   "id": "US0762",
-   "place": null
-  },
-  {
-   "name": "Angelica Loblack",
-   "short": "Jelly",
-   "id": "US0756",
-   "place": null
-  },
-  {
-   "name": "Mike Pinsky",
-   "short": "Mike",
-   "id": "US0768",
-   "place": null
-  },
-  {
-   "name": "Sharonda Cox",
-   "short": "Sharonda",
-   "id": "US0772",
-   "place": null
-  },
-  {
    "name": "Linnea Capobianco",
    "short": "Linnea",
    "id": "US0766",
@@ -60,7 +30,7 @@
    "place": 12
   },
   {
-   "name": "Kilby Kilby",
+   "name": "Danny Kilby",
    "short": "Kilby",
    "id": "US0760",
    "place": 11
@@ -94,9 +64,43 @@
    "short": "Thien An",
    "id": "US0754",
    "place": 6
+  },
+  {
+   "name": "Mike Pinsky",
+   "short": "Mike",
+   "id": "US0768",
+   "place": 5
+  },
+  {
+   "name": "Angelica Loblack",
+   "short": "Jelly",
+   "id": "US0756",
+   "place": 4
+  },
+  {
+   "name": "Devin Way",
+   "short": "Devin",
+   "id": "US0761",
+   "place": 3
+  },
+  {
+   "name": "Eric Macksoud",
+   "short": "Eric",
+   "id": "US0762",
+   "place": 2
+  },
+  {
+   "name": "Sharonda Cox",
+   "short": "Sharonda",
+   "id": "US0772",
+   "place": 1
   }
  ],
- "final_placement": [],
+ "final_placement": [
+  "Sharonda Cox",
+  "Eric Macksoud",
+  "Devin Way"
+ ],
  "forfeit": [],
  "weeks": [
   {
@@ -107,7 +111,7 @@
    "specials": [
     {
      "type": "advantage_used",
-     "player": "Kilby Kilby",
+     "player": "Danny Kilby",
      "source": "review"
     },
     {
@@ -136,11 +140,11 @@
        "target": "Lewis Kelly"
       },
       {
-       "voter": "Kilby Kilby",
+       "voter": "Danny Kilby",
        "target": "Linnea Capobianco"
       },
       {
-       "voter": "Kilby Kilby",
+       "voter": "Danny Kilby",
        "target": "Linnea Capobianco"
       },
       {
@@ -170,11 +174,11 @@
        "target": "Lewis Kelly"
       },
       {
-       "voter": "Kilby Kilby",
+       "voter": "Danny Kilby",
        "target": "Linnea Capobianco"
       },
       {
-       "voter": "Kilby Kilby",
+       "voter": "Danny Kilby",
        "target": "Linnea Capobianco"
       },
       {
@@ -209,8 +213,8 @@
      "type": "tribal_immunity_2",
      "players": [
       "Cristian Chavez",
+      "Danny Kilby",
       "Eric Macksoud",
-      "Kilby Kilby",
       "Lewis Kelly",
       "Sharonda Cox"
      ]
@@ -255,9 +259,9 @@
       "Angelica Loblack",
       "Brady Booker",
       "Carter Krull",
+      "Danny Kilby",
       "Devin Way",
       "Eric Macksoud",
-      "Kilby Kilby",
       "Lewis Kelly",
       "Maggie Nestor",
       "Mike Pinsky",
@@ -282,7 +286,7 @@
        "target": "Brady Booker"
       },
       {
-       "voter": "Kilby Kilby",
+       "voter": "Danny Kilby",
        "target": "Brady Booker"
       },
       {
@@ -353,7 +357,7 @@
        "negated": true
       },
       {
-       "voter": "Kilby Kilby",
+       "voter": "Danny Kilby",
        "target": "Angelica Loblack",
        "negated": true
       },
@@ -405,7 +409,7 @@
   {
    "week": 5,
    "episode": 8,
-   "eliminated": "Kilby Kilby",
+   "eliminated": "Danny Kilby",
    "challenges": [],
    "specials": [],
    "council": {
@@ -422,7 +426,7 @@
        "negated": true
       },
       {
-       "voter": "Kilby Kilby",
+       "voter": "Danny Kilby",
        "target": "Devin Way",
        "negated": true
       },
@@ -433,7 +437,7 @@
       },
       {
        "voter": "Devin Way",
-       "target": "Kilby Kilby"
+       "target": "Danny Kilby"
       },
       {
        "voter": "Angelica Loblack",
@@ -699,6 +703,71 @@
       }
      ]
     ]
+   }
+  },
+  {
+   "week": 11,
+   "episode": 13,
+   "eliminated": "Mike Pinsky",
+   "challenges": [
+    {
+     "type": "indiv_immunity",
+     "players": [
+      "Sharonda Cox"
+     ]
+    }
+   ],
+   "specials": [],
+   "council": {
+    "rounds": [
+     [
+      {
+       "voter": "Eric Macksoud",
+       "target": "Mike Pinsky"
+      },
+      {
+       "voter": "Sharonda Cox",
+       "target": "Mike Pinsky"
+      },
+      {
+       "voter": "Devin Way",
+       "target": "Mike Pinsky"
+      },
+      {
+       "voter": "Angelica Loblack",
+       "target": "Mike Pinsky"
+      },
+      {
+       "voter": "Mike Pinsky",
+       "target": "Eric Macksoud"
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "week": 12,
+   "episode": 13,
+   "eliminated": "Angelica Loblack",
+   "challenges": [
+    {
+     "type": "indiv_immunity",
+     "players": [
+      "Eric Macksoud"
+     ]
+    }
+   ],
+   "specials": [],
+   "jury": {
+    "Kristin Flickinger": "Sharonda Cox",
+    "Danny Kilby": "Sharonda Cox",
+    "Lewis Kelly": "Sharonda Cox",
+    "Maggie Nestor": "Sharonda Cox",
+    "Carter Krull": "Sharonda Cox",
+    "Cristian Chavez": "Sharonda Cox",
+    "Thien An Nguyen": "Sharonda Cox",
+    "Mike Pinsky": "Sharonda Cox",
+    "Angelica Loblack": "Sharonda Cox"
    }
   }
  ],

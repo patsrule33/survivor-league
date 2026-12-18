@@ -1,65 +1,10 @@
 {
  "season": 51,
  "title": "Survivor 51",
- "boots_so_far": 16,
- "episodes_aired": 12,
- "updated": "2026-12-14T05:31",
+ "boots_so_far": 21,
+ "episodes_aired": 13,
+ "updated": "2026-12-18T19:37",
  "cast": [
-  {
-   "name": "Devin",
-   "full_name": "Devin Way",
-   "id": "US0761",
-   "in_game": true,
-   "boot": null,
-   "result": null,
-   "tribe": "Tovuto",
-   "tribe_colour": "#0c41a6",
-   "game_status": "In the game"
-  },
-  {
-   "name": "Eric",
-   "full_name": "Eric Macksoud",
-   "id": "US0762",
-   "in_game": true,
-   "boot": null,
-   "result": null,
-   "tribe": "Tovuto",
-   "tribe_colour": "#0c41a6",
-   "game_status": "In the game"
-  },
-  {
-   "name": "Jelly",
-   "full_name": "Angelica Loblack",
-   "id": "US0756",
-   "in_game": true,
-   "boot": null,
-   "result": null,
-   "tribe": "Tovuto",
-   "tribe_colour": "#0c41a6",
-   "game_status": "In the game"
-  },
-  {
-   "name": "Mike",
-   "full_name": "Mike Pinsky",
-   "id": "US0768",
-   "in_game": true,
-   "boot": null,
-   "result": null,
-   "tribe": "Tovuto",
-   "tribe_colour": "#0c41a6",
-   "game_status": "In the game"
-  },
-  {
-   "name": "Sharonda",
-   "full_name": "Sharonda Cox",
-   "id": "US0772",
-   "in_game": true,
-   "boot": null,
-   "result": null,
-   "tribe": "Tovuto",
-   "tribe_colour": "#0c41a6",
-   "game_status": "In the game"
-  },
   {
    "name": "Aaliyah",
    "full_name": "Aaliyah Puglia",
@@ -127,6 +72,39 @@
    "game_status": null
   },
   {
+   "name": "Devin",
+   "full_name": "Devin Way",
+   "id": "US0761",
+   "in_game": false,
+   "boot": 19,
+   "result": "Runner-up",
+   "tribe": null,
+   "tribe_colour": null,
+   "game_status": null
+  },
+  {
+   "name": "Eric",
+   "full_name": "Eric Macksoud",
+   "id": "US0762",
+   "in_game": false,
+   "boot": 20,
+   "result": "Runner-up",
+   "tribe": null,
+   "tribe_colour": null,
+   "game_status": null
+  },
+  {
+   "name": "Jelly",
+   "full_name": "Angelica Loblack",
+   "id": "US0756",
+   "in_game": false,
+   "boot": 18,
+   "result": "Lost fire challenge",
+   "tribe": null,
+   "tribe_colour": null,
+   "game_status": null
+  },
+  {
    "name": "Jenna",
    "full_name": "Jenna Doore",
    "id": "US0763",
@@ -139,7 +117,7 @@
   },
   {
    "name": "Kilby",
-   "full_name": "Kilby Kilby",
+   "full_name": "Danny Kilby",
    "id": "US0760",
    "in_game": false,
    "boot": 11,
@@ -193,6 +171,17 @@
    "game_status": null
   },
   {
+   "name": "Mike",
+   "full_name": "Mike Pinsky",
+   "id": "US0768",
+   "in_game": false,
+   "boot": 17,
+   "result": "15th voted out",
+   "tribe": null,
+   "tribe_colour": null,
+   "game_status": null
+  },
+  {
    "name": "Ori",
    "full_name": "Ori Jean-Charles",
    "id": "US0769",
@@ -221,6 +210,17 @@
    "in_game": false,
    "boot": 3,
    "result": "Quit",
+   "tribe": null,
+   "tribe_colour": null,
+   "game_status": null
+  },
+  {
+   "name": "Sharonda",
+   "full_name": "Sharonda Cox",
+   "id": "US0772",
+   "in_game": false,
+   "boot": 21,
+   "result": "Sole Survivor",
    "tribe": null,
    "tribe_colour": null,
    "game_status": null
